@@ -1,6 +1,6 @@
 # Proforma Studio
 
-Application de facturation proforma avec interface statique, authentification Supabase et synchronisation sécurisée des clients VosFactures. Le catalogue actif comprend dix marques : Voomstore, Voomnet Technology (`VNT`), Magasin Informatique, Onduleurs, Licences, Groupes électrogènes, Le Grand Bâtiment, Starlink CI, Entreprise Informatique et Cabinet VF. Voomnet Technology utilise `contact@voomnettechnology.ci`, le domaine `voomnettechnology.ci` et le logo fourni ; son adresse, son téléphone et son WhatsApp restent à renseigner tant qu’ils ne sont pas confirmés.
+Application de facturation proforma avec interface statique, authentification Supabase et synchronisation sécurisée des clients VosFactures. Le catalogue actif comprend onze marques : Voomstore, Voomnet Technology (`VNT`), Magasin Informatique, Onduleurs, Licences, Groupes électrogènes, Le Grand Bâtiment, Starlink CI, Entreprise Informatique, Cabinet VF et Encaci Côte d’Ivoire. Voomnet Technology utilise `contact@voomnettechnology.ci`, le domaine `voomnettechnology.ci` et le logo fourni ; son adresse, son téléphone et son WhatsApp restent à renseigner tant qu’ils ne sont pas confirmés. Encaci utilise le domaine `encaci.ci`, l’adresse `Abidjan · Angré Star 14, Abidjan, Côte d’Ivoire`, le téléphone `+225 07 57 59 68 05` et l’e-mail `contact@encaci.ci`.
 
 ## Utilisation
 
